@@ -1,0 +1,24 @@
+/* Imports */
+@import url("https://fonts.cdnfonts.com/css/oh-mighty-isis");
+@import url("https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap");
+
+/* Standard regular style */
+#Page-Header-Poseidon {
+  font-family: "Caesar Dressing", cursive;
+  letter-spacing: 10px;
+  margin-top: 40px;
+  margin-left: 40px;
+  text-align: left;
+}
+
+#Page-Header-Poseidon h1 {
+  font-size: 50px;
+  text-shadow: 4px 5px 0px rgba(56, 56, 56, 0.45);
+}
+
+p {
+  font-family: "Oh Mighty Isis", sans-serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+  
+}
