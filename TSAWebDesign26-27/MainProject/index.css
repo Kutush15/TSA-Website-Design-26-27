@@ -12,6 +12,16 @@ body {
   background-size: cover;
 }
 
+/* Navigation Bar Styles */
+#Nav-Bar-Phanes {
+  width: 100%;
+  height: 60px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
 
 /* Page Header Styles*/
