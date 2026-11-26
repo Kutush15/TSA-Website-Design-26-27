@@ -1,24 +1,44 @@
 /* Imports */
-@import url("https://fonts.cdnfonts.com/css/oh-mighty-isis");
-@import url("https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap");
 
-/* Standard regular style */
-#Page-Header-Poseidon {
-  font-family: "Caesar Dressing", cursive;
+/* General Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "BBH Bogle", sans-serif;
+  background: url("Images/Backgrounds/Phanes-Background.jpg") no-repeat center
+    center fixed;
+  background-size: cover;
+}
+
+/* Page Header Styles*/
+#Page-Header-Phanes {
   letter-spacing: 10px;
   margin-top: 40px;
-  margin-left: 40px;
+  margin-left: 30px;
+  margin-bottom: 0px;
   text-align: left;
 }
 
-#Page-Header-Poseidon h1 {
-  font-size: 50px;
-  text-shadow: 4px 5px 0px rgba(56, 56, 56, 0.45);
+#Page-Header-Phanes h1 {
+  font-family: "Manufacturing Consent", sans-serif;
+  font-size: 75px;
+  text-shadow: -3px 5px 0px rgba(110, 107, 107, 0.45);
+  margin-bottom: 0; /* <-- Add this to remove the H1's default space */
 }
 
-p {
-  font-family: "Oh Mighty Isis", sans-serif;
+/* Page Description Styles */
+#Page-Description-Phanes {
+  font-family: "BBH Bogle", sans-serif;
   font-size: 20px;
-  letter-spacing: 2px;
-  
+}
+
+#Page-Description-Phanes p {
+  margin-top: 0px;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: left;
+  letter-spacing: 1.75px;
+  line-height: 0.9;
 }
