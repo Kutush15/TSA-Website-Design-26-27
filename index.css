@@ -102,7 +102,7 @@ body::before {
   position: fixed;
   z-index: 5;
   left: max(49.7vw, 71.6vh);
-  top: 10%;
+  top: 7%;
   width: max(86vw, 123vh);
   height: max(86vw, 123vh);
   transform: translate(-50%, -50%);
