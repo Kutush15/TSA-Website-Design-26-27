@@ -30,7 +30,7 @@ body::before {
       rgba(0, 0, 0, 0.4) 40%,
       rgba(0, 0, 0, 0.1) 80%
     ),
-    url("C:\\TSAWebDesign26-27\\TerraformMoon\\MoonPic.jpg") no-repeat center center fixed;
+    url("MoonPic.jpg") no-repeat center center fixed;
   background-size: cover;
   filter: grayscale(100%);
   transform: scaleY(-1);
